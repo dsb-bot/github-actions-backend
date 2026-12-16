@@ -1,28 +1,28 @@
 {
   "student": {
-    "https://dsbmobile.de/data/186f7688-2ec3-4b7f-b265-0f006cd44ef7/3edfabc5-6cc9-4f9f-b0b2-4e6ca078f072/subst_001.htm": {
-      "detail": "https://dsbmobile.de/data/186f7688-2ec3-4b7f-b265-0f006cd44ef7/3edfabc5-6cc9-4f9f-b0b2-4e6ca078f072/subst_001.htm",
-      "date": "15.12.2026 16:37",
+    "https://dsbmobile.de/data/186f7688-2ec3-4b7f-b265-0f006cd44ef7/c233db31-2566-4554-aa05-31e4bd2b4d14/subst_001.htm": {
+      "detail": "https://dsbmobile.de/data/186f7688-2ec3-4b7f-b265-0f006cd44ef7/c233db31-2566-4554-aa05-31e4bd2b4d14/subst_001.htm",
+      "date": "16.12.2026 08:28",
       "title": "DSB App Schüler"
     },
-    "https://dsbmobile.de/data/186f7688-2ec3-4b7f-b265-0f006cd44ef7/08ce7a16-6058-43ef-8757-760cfe215138/subst_001.htm": {
-      "detail": "https://dsbmobile.de/data/186f7688-2ec3-4b7f-b265-0f006cd44ef7/08ce7a16-6058-43ef-8757-760cfe215138/subst_001.htm",
-      "date": "15.12.2026 16:37",
+    "https://dsbmobile.de/data/186f7688-2ec3-4b7f-b265-0f006cd44ef7/6b1523fe-58e5-44ef-85db-4486eecd58ec/subst_001.htm": {
+      "detail": "https://dsbmobile.de/data/186f7688-2ec3-4b7f-b265-0f006cd44ef7/6b1523fe-58e5-44ef-85db-4486eecd58ec/subst_001.htm",
+      "date": "16.12.2026 08:28",
       "title": "DSB App SuS morgen"
     }
   },
   "teacher": {
-    "converted_Lehrer_20261217_1": {
-      "detail": "converted_Lehrer_20261217_1",
-      "title": "17.12.2026 Donnerstag, Woche B",
-      "date": "2026-12-15T15:42:59.700755",
-      "original_url": "https://dsbmobile.de/data/e7cc7c70-5388-4899-92b8-c92b5ec692bb/29e416b1-8662-4502-96c6-0d63b878e48a/29e416b1-8662-4502-96c6-0d63b878e48a.htm"
-    },
-    "converted_Lehrer_20261218_2": {
-      "detail": "converted_Lehrer_20261218_2",
+    "converted_Lehrer_20261218_1": {
+      "detail": "converted_Lehrer_20261218_1",
       "title": "18.12.2026 Freitag, Woche B",
-      "date": "2026-12-15T15:42:59.707489",
-      "original_url": "https://dsbmobile.de/data/e7cc7c70-5388-4899-92b8-c92b5ec692bb/29e416b1-8662-4502-96c6-0d63b878e48a/29e416b1-8662-4502-96c6-0d63b878e48a.htm"
+      "date": "2026-12-16T07:29:54.680256",
+      "original_url": "https://dsbmobile.de/data/e7cc7c70-5388-4899-92b8-c92b5ec692bb/9b12ba22-e7c1-4a1e-97e6-b5e3e21e22de/9b12ba22-e7c1-4a1e-97e6-b5e3e21e22de.htm"
+    },
+    "converted_Lehrer_20261221_2": {
+      "detail": "converted_Lehrer_20261221_2",
+      "title": "21.12.2026 Montag, Woche A",
+      "date": "2026-12-16T07:29:54.699509",
+      "original_url": "https://dsbmobile.de/data/e7cc7c70-5388-4899-92b8-c92b5ec692bb/9b12ba22-e7c1-4a1e-97e6-b5e3e21e22de/9b12ba22-e7c1-4a1e-97e6-b5e3e21e22de.htm"
     }
   }
 }
